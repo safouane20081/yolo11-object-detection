@@ -1,0 +1,9 @@
+# Edit this file to point at your YOLO-format dataset.
+# The paths can be absolute or relative to this YAML file.
+path: ../datasets/example_dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: object
